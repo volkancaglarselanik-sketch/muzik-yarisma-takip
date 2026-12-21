@@ -1,5 +1,14 @@
 {
  "found": {
+  "bursa.meb.gov.tr:6744": {
+   "deadline": "2027-01-22",
+   "kind": "erasmus",
+   "seen": "2026-12-21",
+   "source": "Bursa İl MEM",
+   "stamp": "20261221T120201Z",
+   "title": "ERASMUS+ 2026 OKUL EĞİTİMİ ALANI KONSORSİYUMU KATILIMCI PERSONEL BAŞVURULARI BAŞLIYOR",
+   "url": "https://bursa.meb.gov.tr/www/erasmus-2026-okul-egitimi-alani-konsorsiyumu-katilimci-personel-basvurulari-basliyor/icerik/6744/tr"
+  },
   "https://www.ua.gov.tr/haber/2027-yili-avrupa-dayanisma-programi-esc-teklif-cagrisi-ve-program-rehberi-yayimlandi": {
    "deadline": null,
    "kind": "erasmus",
@@ -176,6 +185,8 @@
   "bursa.meb.gov.tr:6741": "2026-12-17",
   "bursa.meb.gov.tr:6742": "2026-12-17",
   "bursa.meb.gov.tr:6743": "2026-12-18",
+  "bursa.meb.gov.tr:6744": "2026-12-21",
+  "bursa.meb.gov.tr:6745": "2026-12-21",
   "buyukorhan.meb.gov.tr:1187": "2026-10-27",
   "buyukorhan.meb.gov.tr:1200": "2026-10-27",
   "buyukorhan.meb.gov.tr:1559": "2026-10-27",
@@ -455,7 +466,9 @@
   "https://www.bursa.bel.tr/haber/buyuksehir-erdogan-caddesini-yeniliyor": "2026-10-27",
   "https://www.bursa.bel.tr/haber/buyuksehir-gecit-koprusu-ve-baglanti-yollarini-yeniledi": "2026-11-22",
   "https://www.bursa.bel.tr/haber/buyuksehir-gunestepede-altyapiyi-guclendiriyor": "2026-12-05",
+  "https://www.bursa.bel.tr/haber/buyuksehir-her-baslangicta-genclerin-yaninda": "2026-12-21",
   "https://www.bursa.bel.tr/haber/buyuksehir-ile-mevlananin-izinde-manevi-yolculuk": "2026-12-15",
+  "https://www.bursa.bel.tr/haber/buyuksehir-ile-meydan-ureten-kadinlarin": "2026-12-21",
   "https://www.bursa.bel.tr/haber/buyuksehir-ile-uretici-de-tuketici-de-memnun-37783": "2026-10-27",
   "https://www.bursa.bel.tr/haber/buyuksehir-ile-yuzmeyi-ogrenen-minikler-sertifikalarina-kavustu": "2026-12-15",
   "https://www.bursa.bel.tr/haber/buyuksehir-inegolde-mahalle-yollarini-yeniliyor": "2026-11-12",
@@ -500,6 +513,7 @@
   "https://www.bursa.bel.tr/haber/buyuksehirden-ogrencilere-koruyucu-egitim-destegi": "2026-11-28",
   "https://www.bursa.bel.tr/haber/buyuksehirden-ogretmenlere-muze-elcisi-egitimi": "2026-11-28",
   "https://www.bursa.bel.tr/haber/buyuksehirden-personele-bilgi-belge-ve-arsiv-yonetimi-egitimi": "2026-12-13",
+  "https://www.bursa.bel.tr/haber/buyuksehirden-personele-proje-dongusu-yonetimi-ve-proje-hazirlama-egitimi": "2026-12-21",
   "https://www.bursa.bel.tr/haber/buyuksehirden-personeline-farkindalik-egitimi": "2026-12-03",
   "https://www.bursa.bel.tr/haber/buyuksehirden-tip-1-diyabetli-universite-ogrencilerine-sensor-destegi": "2026-11-18",
   "https://www.bursa.bel.tr/haber/buyuksehirden-universite-adaylarina-ucretsiz-deneme-sinavi": "2026-11-25",
@@ -527,6 +541,7 @@
   "https://www.bursa.bel.tr/haber/gencler-buyuksehir-ile-kurulusun-izini-surdu": "2026-11-02",
   "https://www.bursa.bel.tr/haber/genclere-universite-yolunda-buyuksehir-destegi": "2026-11-26",
   "https://www.bursa.bel.tr/haber/inegolde-icme-suyu-arzina-buyuksehir-guvencesi": "2026-11-23",
+  "https://www.bursa.bel.tr/haber/inegolde-yollar-yenileniyor-2": "2026-12-21",
   "https://www.bursa.bel.tr/haber/insani-yasatan-sehir-bursada-sosyal-belediyecilikte-yeni-donem": "2026-12-19",
   "https://www.bursa.bel.tr/haber/japonyada-bursa-ruzgari": "2026-11-24",
   "https://www.bursa.bel.tr/haber/kelesin-uc-mahallesinde-yol-mesaisi": "2026-10-27",
@@ -537,6 +552,7 @@
   "https://www.bursa.bel.tr/haber/orhanelinin-icme-suyuna-buyuksehir-guvencesi": "2026-11-12",
   "https://www.bursa.bel.tr/haber/sehir-tiyatrosunda-altin-sezon": "2026-12-12",
   "https://www.bursa.bel.tr/haber/sosyoloji-konusmalari-basladi-ilk-durak-dijital-genclik": "2026-11-29",
+  "https://www.bursa.bel.tr/haber/turk-sanat-muzigi-nameleri-sanatseverlerle-bulustu": "2026-12-21",
   "https://www.bursa.bel.tr/haber/turkiye-azerbaycan-kardeslik-baglari-kulturel-mirasla-yasatiliyor": "2026-11-03",
   "https://www.bursa.bel.tr/haber/uc-bas-sesinden-unutulmaz-senfonik-konser": "2026-11-03",
   "https://www.bursa.bel.tr/haber/uluslararasi-fuarda-bursaya-yogun-ilgi": "2026-10-27",
