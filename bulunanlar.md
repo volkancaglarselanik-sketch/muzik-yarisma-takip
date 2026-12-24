@@ -4,6 +4,7 @@ En yeni üstte. Son başvuru tarihi duyuru metninden otomatik okunur, kontrol et
 
 | Bulundu | Tür | Duyuru | Kaynak | Son başvuru |
 |---|---|---|---|---|
+| 2026-12-24 | Müzik | ["ÂKİF'İN ÜLKÜSÜ, YÜZYILIN ÖYKÜSÜ" TEMALI YARIŞMALAR DÜZENLENİYOR](https://gemlik.meb.gov.tr/www/quotakif039in-ulkusu-yuzyilin-oykusuquot-temali-yarismalar-duzenleniyor/icerik/2317/tr) | Gemlik İlçe MEM | – |
 | 2026-12-23 | Müzik | ["ÂKİF'İN ÜLKÜSÜ, YÜZYILIN ÖYKÜSÜ" TEMALI YARIŞMALAR DÜZENLENİYOR](https://bursa.meb.gov.tr/www/quotakif039in-ulkusu-yuzyilin-oykusuquot-temali-yarismalar-duzenleniyor/icerik/6759/tr) | Bursa İl MEM | – |
 | 2026-12-23 | Müzik | ["ÂKİF'İN ÜLKÜSÜ, YÜZYILIN ÖYKÜSÜ" TEMALI YARIŞMALAR DÜZENLENİYOR](https://tegm.meb.gov.tr/www/quotakif039in-ulkusu-yuzyilin-oykusuquot-temali-yarismalar-duzenleniyor/icerik/1390/tr) | Temel Eğitim GM | – |
 | 2026-12-22 | Erasmus+/eTwinning | [KA2 - İş Birliği için Ortaklıklar 2027 Yılı Teklif Çağrısı Başvuruları Hakkında Bilgilendirme 2027 Yılı Erasmus+ Teklif Çağrısı kapsamında, Mesleki Eğitim, Okul Eğitimi, Yetişkin Eğitimi, G... --> 21.12.2026](https://www.ua.gov.tr/haber/ka2_2027_duyuru/) | Ulusal Ajans | 2027-03-09 |
