@@ -4,6 +4,7 @@ En yeni üstte. Son başvuru tarihi duyuru metninden otomatik okunur, kontrol et
 
 | Bulundu | Tür | Duyuru | Kaynak | Son başvuru |
 |---|---|---|---|---|
+| 2026-12-25 | Erasmus+/eTwinning | [Erasmus+ Programı 2027 Yılı 1. Dönem Okul Gelişimi için Avrupa Ortaklıkları (KA240) Uygun Katılımcı Kuruluşlar Listesi Erasmus+ 2027 Teklif Çağrısı (2027 yılı Erasmus+ Teklif Çağrısı) ve Program Kılavuzu (<a href="https://erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme-g... --> 25.12.2026](https://www.ua.gov.tr/haber/ka240-uygun-kuruluslar/) | Ulusal Ajans | 2027-03-09 |
 | 2026-12-24 | Müzik | ["ÂKİF'İN ÜLKÜSÜ, YÜZYILIN ÖYKÜSÜ" TEMALI YARIŞMALAR DÜZENLENİYOR](https://gemlik.meb.gov.tr/www/quotakif039in-ulkusu-yuzyilin-oykusuquot-temali-yarismalar-duzenleniyor/icerik/2317/tr) | Gemlik İlçe MEM | – |
 | 2026-12-23 | Müzik | ["ÂKİF'İN ÜLKÜSÜ, YÜZYILIN ÖYKÜSÜ" TEMALI YARIŞMALAR DÜZENLENİYOR](https://bursa.meb.gov.tr/www/quotakif039in-ulkusu-yuzyilin-oykusuquot-temali-yarismalar-duzenleniyor/icerik/6759/tr) | Bursa İl MEM | – |
 | 2026-12-23 | Müzik | ["ÂKİF'İN ÜLKÜSÜ, YÜZYILIN ÖYKÜSÜ" TEMALI YARIŞMALAR DÜZENLENİYOR](https://tegm.meb.gov.tr/www/quotakif039in-ulkusu-yuzyilin-oykusuquot-temali-yarismalar-duzenleniyor/icerik/1390/tr) | Temel Eğitim GM | – |

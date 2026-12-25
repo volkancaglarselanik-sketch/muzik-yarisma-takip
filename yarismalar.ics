@@ -62,4 +62,37 @@ DESCRIPTION:Yarın son gün: KA2 - İş Birliği için Ortaklıklar 2027 Y
  \, Yetişkin Eğitimi\, G... --> 21.12.2026
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:https---www-ua-gov-tr-haber-ka240-uygun-kuruluslar@muzik-yarisma-takip
+DTSTAMP:20261225T113956Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:⏰ Son başvuru: Erasmus+ Programı 2027 Yılı 1. Dönem Okul Ge
+ lişimi için Avrupa Ortaklıkları (KA240) Uygun Katılımcı Kuruluşlar
+  Listesi Erasmus+ 2027 Teklif Çağrısı (2027 yılı Erasmus+ Teklif Ça
+ ğrısı) ve Program Kılavuzu (<a href="https://erasmus-plus.ec.europa.eu
+ /sites/default/files/2026-11/programme-g... --> 25.12.2026
+DESCRIPTION:Ulusal Ajans\nhttps://www.ua.gov.tr/haber/ka240-uygun-kurulusl
+ ar/
+URL:https://www.ua.gov.tr/haber/ka240-uygun-kuruluslar/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT14H
+DESCRIPTION:1 hafta kaldı: Erasmus+ Programı 2027 Yılı 1. Dönem Okul 
+ Gelişimi için Avrupa Ortaklıkları (KA240) Uygun Katılımcı Kuruluşl
+ ar Listesi Erasmus+ 2027 Teklif Çağrısı (2027 yılı Erasmus+ Teklif 
+ Çağrısı) ve Program Kılavuzu (<a href="https://erasmus-plus.ec.europa
+ .eu/sites/default/files/2026-11/programme-g... --> 25.12.2026
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT14H
+DESCRIPTION:Yarın son gün: Erasmus+ Programı 2027 Yılı 1. Dönem Okul
+  Gelişimi için Avrupa Ortaklıkları (KA240) Uygun Katılımcı Kuruluş
+ lar Listesi Erasmus+ 2027 Teklif Çağrısı (2027 yılı Erasmus+ Teklif 
+ Çağrısı) ve Program Kılavuzu (<a href="https://erasmus-plus.ec.europa
+ .eu/sites/default/files/2026-11/programme-g... --> 25.12.2026
+END:VALARM
+END:VEVENT
 END:VCALENDAR
