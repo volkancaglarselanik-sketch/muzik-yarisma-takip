@@ -34,35 +34,6 @@ DESCRIPTION:Yarın son gün: ERASMUS+ 2026 OKUL EĞİTİMİ ALANI KONSORS
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:https---www-ua-gov-tr-haber-ka2-2027-duyuru@muzik-yarisma-takip
-DTSTAMP:20261221T211035Z
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270310
-TRANSP:TRANSPARENT
-SUMMARY:⏰ Son başvuru: KA2 - İş Birliği için Ortaklıklar 2027 Yıl
- ı Teklif Çağrısı Başvuruları Hakkında Bilgilendirme 2027 Yılı Er
- asmus+ Teklif Çağrısı kapsamında\, Mesleki Eğitim\, Okul Eğitimi\, 
- Yetişkin Eğitimi\, G... --> 21.12.2026
-DESCRIPTION:Ulusal Ajans\nhttps://www.ua.gov.tr/haber/ka2_2027_duyuru/
-URL:https://www.ua.gov.tr/haber/ka2_2027_duyuru/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P6DT14H
-DESCRIPTION:1 hafta kaldı: KA2 - İş Birliği için Ortaklıklar 2027 Y
- ılı Teklif Çağrısı Başvuruları Hakkında Bilgilendirme 2027 Yılı
-  Erasmus+ Teklif Çağrısı kapsamında\, Mesleki Eğitim\, Okul Eğitimi
- \, Yetişkin Eğitimi\, G... --> 21.12.2026
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT14H
-DESCRIPTION:Yarın son gün: KA2 - İş Birliği için Ortaklıklar 2027 Y
- ılı Teklif Çağrısı Başvuruları Hakkında Bilgilendirme 2027 Yılı
-  Erasmus+ Teklif Çağrısı kapsamında\, Mesleki Eğitim\, Okul Eğitimi
- \, Yetişkin Eğitimi\, G... --> 21.12.2026
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:https---www-ua-gov-tr-haber-ka240-uygun-kuruluslar@muzik-yarisma-takip
 DTSTAMP:20261225T113956Z
 DTSTART;VALUE=DATE:20270309
@@ -93,6 +64,35 @@ DESCRIPTION:Yarın son gün: Erasmus+ Programı 2027 Yılı 1. Dönem Okul
  lar Listesi Erasmus+ 2027 Teklif Çağrısı (2027 yılı Erasmus+ Teklif 
  Çağrısı) ve Program Kılavuzu (<a href="https://erasmus-plus.ec.europa
  .eu/sites/default/files/2026-11/programme-g... --> 25.12.2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:https---www-ua-gov-tr-haber-ka2-2027-duyuru@muzik-yarisma-takip
+DTSTAMP:20261221T211035Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:⏰ Son başvuru: KA2 - İş Birliği için Ortaklıklar 2027 Yıl
+ ı Teklif Çağrısı Başvuruları Hakkında Bilgilendirme 2027 Yılı Er
+ asmus+ Teklif Çağrısı kapsamında\, Mesleki Eğitim\, Okul Eğitimi\, 
+ Yetişkin Eğitimi\, G... --> 21.12.2026
+DESCRIPTION:Ulusal Ajans\nhttps://www.ua.gov.tr/haber/ka2_2027_duyuru/
+URL:https://www.ua.gov.tr/haber/ka2_2027_duyuru/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT14H
+DESCRIPTION:1 hafta kaldı: KA2 - İş Birliği için Ortaklıklar 2027 Y
+ ılı Teklif Çağrısı Başvuruları Hakkında Bilgilendirme 2027 Yılı
+  Erasmus+ Teklif Çağrısı kapsamında\, Mesleki Eğitim\, Okul Eğitimi
+ \, Yetişkin Eğitimi\, G... --> 21.12.2026
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT14H
+DESCRIPTION:Yarın son gün: KA2 - İş Birliği için Ortaklıklar 2027 Y
+ ılı Teklif Çağrısı Başvuruları Hakkında Bilgilendirme 2027 Yılı
+  Erasmus+ Teklif Çağrısı kapsamında\, Mesleki Eğitim\, Okul Eğitimi
+ \, Yetişkin Eğitimi\, G... --> 21.12.2026
 END:VALARM
 END:VEVENT
 END:VCALENDAR
