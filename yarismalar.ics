@@ -34,6 +34,57 @@ DESCRIPTION:Yarın son gün: ERASMUS+ 2026 OKUL EĞİTİMİ ALANI KONSORS
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bursa-meb-gov-tr-6777@muzik-yarisma-takip
+DTSTAMP:20261229T125028Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:⏰ Son başvuru: Erasmus+ Okul Eğitimi Alanı 2027 Konsorsiyum 
+ Üyeliği Başvuruları Başladı
+DESCRIPTION:Bursa İl MEM\nhttps://bursa.meb.gov.tr/www/erasmus-okul-egiti
+ mi-alani-2027-konsorsiyum-uyeligi-basvurulari-basladi/icerik/6777/tr
+URL:https://bursa.meb.gov.tr/www/erasmus-okul-egitimi-alani-2027-konsorsiy
+ um-uyeligi-basvurulari-basladi/icerik/6777/tr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT14H
+DESCRIPTION:1 hafta kaldı: Erasmus+ Okul Eğitimi Alanı 2027 Konsorsiyum
+  Üyeliği Başvuruları Başladı
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT14H
+DESCRIPTION:Yarın son gün: Erasmus+ Okul Eğitimi Alanı 2027 Konsorsiyu
+ m Üyeliği Başvuruları Başladı
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gemlik-meb-gov-tr-2319@muzik-yarisma-takip
+DTSTAMP:20261229T125028Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:⏰ Son başvuru: Bursa İl Milli Eğitim Müdürlüğü Erasmus+ 
+ Okul Eğitimi Alanı 2027 Konsorsiyumu Başvuru Rehberi
+DESCRIPTION:Gemlik İlçe MEM\nhttps://gemlik.meb.gov.tr/www/bursa-il-mill
+ i-egitim-mudurlugu-erasmus-okul-egitimi-alani-2027-konsorsiyumu-basvuru-re
+ hberi/icerik/2319/tr
+URL:https://gemlik.meb.gov.tr/www/bursa-il-milli-egitim-mudurlugu-erasmus-
+ okul-egitimi-alani-2027-konsorsiyumu-basvuru-rehberi/icerik/2319/tr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT14H
+DESCRIPTION:1 hafta kaldı: Bursa İl Milli Eğitim Müdürlüğü Erasmus
+ + Okul Eğitimi Alanı 2027 Konsorsiyumu Başvuru Rehberi
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT14H
+DESCRIPTION:Yarın son gün: Bursa İl Milli Eğitim Müdürlüğü Erasmu
+ s+ Okul Eğitimi Alanı 2027 Konsorsiyumu Başvuru Rehberi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:https---www-ua-gov-tr-haber-ka240-uygun-kuruluslar@muzik-yarisma-takip
 DTSTAMP:20261225T113956Z
 DTSTART;VALUE=DATE:20270309
